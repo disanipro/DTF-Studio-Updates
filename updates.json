@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.3",
-  "released_at": "2026-12-23",
-  "notes": "Barra superior unificada estilo Disanicut, diálogos propios, protección de interfaz, código ofuscado y actualizaciones automáticas.",
+  "latest_version": "2.0.4",
+  "released_at": "2026-12-24",
+  "notes": "Mesa de trabajo Pro: formato 50x100 cm por defecto, giro individual Precisa (10°) / Libre (1°), mover diseños entre hojas, fondo de color de vista previa, limpiador de halos DTF por imagen y exportación PDF + PNG + PSD.",
   "gumroad_url": "https://app.gumroad.com/library",
   "download_win": "https://app.gumroad.com/library",
   "download_mac": "https://app.gumroad.com/library",
