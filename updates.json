@@ -1,0 +1,34 @@
+{
+  "latest_version": "2.0.3",
+  "released_at": "2026-12-23",
+  "notes": "Barra superior unificada estilo Disanicut, diálogos propios, protección de interfaz, código ofuscado y actualizaciones automáticas.",
+  "gumroad_url": "https://app.gumroad.com/library",
+  "download_win": "https://app.gumroad.com/library",
+  "download_mac": "https://app.gumroad.com/library",
+  "models": [
+    {
+      "id": "vaso_termico_20oz",
+      "name": "Vaso térmico / Tumbler 20 oz",
+      "category": "Vasos y Tazas",
+      "month": "Próximo pack",
+      "size_mb": 2.4,
+      "glb_url": ""
+    },
+    {
+      "id": "bolso_totebag",
+      "name": "Bolso Tote Bag algodón",
+      "category": "Bolsos y Accesorios",
+      "month": "Próximo pack",
+      "size_mb": 1.8,
+      "glb_url": ""
+    },
+    {
+      "id": "gorra_trucker",
+      "name": "Gorra Trucker / Snapback",
+      "category": "Gorras",
+      "month": "Próximo pack",
+      "size_mb": 2.1,
+      "glb_url": ""
+    }
+  ]
+}
