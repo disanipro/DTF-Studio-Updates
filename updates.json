@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.0.6",
+  "latest_version": "2.0.7",
   "released_at": "2026-12-24",
-  "notes": "Mesa de trabajo Pro: formato 50x100 cm por defecto, recortar márgenes vacíos al tope, cuadro y marcas de corte que giran con cada imagen (Precisa 10° / Libre 1°), pasar entre hojas, vista previa sobre tela, limpiador sutil de halos DTF en milímetros (mm) y exportación PDF + PNG + PSD.",
+  "notes": "Mesa de trabajo Pro: tamaño y recorte al tope independientes por imagen, controles numéricos oscuros con flechas, botón Duplicar en cada tarjeta, tiradores de escala en las 4 esquinas rotando con el cuadro, giro Precisa 10° / Libre 1°, vista previa sobre tela, limpiador sutil de halos en mm y exportación PDF + PNG + PSD.",
   "gumroad_url": "https://app.gumroad.com/library",
   "download_win": "https://app.gumroad.com/library",
   "download_mac": "https://app.gumroad.com/library",
