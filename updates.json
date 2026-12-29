@@ -1,34 +1,12 @@
 {
-  "latest_version": "2.0.8",
-  "released_at": "2026-12-24",
-  "notes": "Mesa de trabajo Pro: Organizar respeta el orden y las hojas existentes (con botón individual por hoja), pegado magnético mínimo (0,2 cm) y controles numéricos oscuros [ − | valor | + ] en toda la aplicación.",
-  "gumroad_url": "https://app.gumroad.com/library",
-  "download_win": "https://app.gumroad.com/library",
-  "download_mac": "https://app.gumroad.com/library",
-  "models": [
-    {
-      "id": "vaso_termico_20oz",
-      "name": "Vaso térmico / Tumbler 20 oz",
-      "category": "Vasos y Tazas",
-      "month": "Próximo pack",
-      "size_mb": 2.4,
-      "glb_url": ""
-    },
-    {
-      "id": "bolso_totebag",
-      "name": "Bolso Tote Bag algodón",
-      "category": "Bolsos y Accesorios",
-      "month": "Próximo pack",
-      "size_mb": 1.8,
-      "glb_url": ""
-    },
-    {
-      "id": "gorra_trucker",
-      "name": "Gorra Trucker / Snapback",
-      "category": "Gorras",
-      "month": "Próximo pack",
-      "size_mb": 2.1,
-      "glb_url": ""
-    }
-  ]
+    "date":  "2026-12-29",
+    "title":  "DTF STUDIO PRO v2.0.9 — Fidelidad total de color, sombras y biseles",
+    "url":  "https://app.gumroad.com/library",
+    "version":  "2.0.9",
+    "notes":  [
+                  "Fidelidad 100 % en Sin trama y Con trama: respeta sombras oscuras, biseles 3D, reflejos y degradados originales sin reventarlos a neon.",
+                  "Correccion matematica del motor de semitono (unmix exacto y degradado equilibrado en 40) para tramar solo las transiciones hacia el color quitado.",
+                  "Render 3D con NeutralToneMapping para mantener verdes, rojos y tonos intensos fieles al diseno original.",
+                  "Misma mejora aplicada en los plugins de Photoshop Pro y Free."
+              ]
 }
